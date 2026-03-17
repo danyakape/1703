@@ -1,0 +1,64 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1280" d:DesignHeight="720"
+        MinHeight="480" MinWidth="640"
+        x:Class="AvaloniaApplication11.MainWindow"
+        Title="Авторизация"
+        WindowStartupLocation="CenterOwner"
+        x:CompileBindings="False">
+
+    <Grid RowDefinitions="*,auto,*"
+          ColumnDefinitions="*,auto,*"
+          ShowGridLines="True">
+        <StackPanel Grid.Column="1" Grid.Row="1" 
+                    Background="GreenYellow" 
+                    Margin="10"
+                    Width="350" Height="450">
+            <TextBlock Text="Авторизация" FontSize="22"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Stretch"
+                       Margin="20 50"/>
+
+            <TextBlock Text="" FontSize="14"
+                       HorizontalAlignment="Center"
+                       x:Name="ErrorTextBlock"/>
+
+
+
+
+
+
+            <TextBox Watermark="Логин" Margin="40 40"
+                     x:Name="LoginTextBox"/>
+            <TextBox Watermark="Пароль" Margin="40 10"
+                     x:Name="PasswordTextBox"/>
+
+            <Panel>
+				
+                           
+            <Button Content="Войти" 
+                    x:Name="LoginButton"
+                    Click="Button_Click_Login"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Bottom"
+                    
+                    Margin="20 40"/>
+            <Button Content="Выйти" Click="Button_Click_Exit"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="20 40"/>
+            </Panel>
+
+
+
+            
+			
+        </StackPanel>
+		
+    </Grid>
+
+    
+    
+</Window>
